@@ -1,0 +1,42 @@
+import { test, expect } from '@playwright/test';
+
+
+test('test', async ({ page }) => {
+  await page.goto('https://northjerseyaquatics.com/register/');
+  await page.getByRole('textbox', { name: 'First Name *' }).click();
+  await page.getByRole('textbox', { name: 'First Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'First Name *' }).fill('V');
+  await page.getByRole('textbox', { name: 'First Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'First Name *' }).fill('Vrushali');
+  await page.getByRole('textbox', { name: 'First Name *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Last Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Last Name *' }).fill('V');
+  await page.getByRole('textbox', { name: 'Last Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Last Name *' }).fill('Vaidya');
+  await page.getByRole('textbox', { name: 'Last Name *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Email *' }).fill('vvaidya@tiuconsulting.com');
+  await page.getByRole('textbox', { name: 'Email *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Phone *' }).fill('2025212320');
+  await page.getByRole('textbox', { name: 'Child Name(s) and Ages *' }).click();
+  await page.getByRole('textbox', { name: 'Child Name(s) and Ages *' }).fill('1');
+  await page.getByRole('textbox', { name: 'Previous Experience and' }).click();
+  await page.getByRole('textbox', { name: 'Previous Experience and' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Previous Experience and' }).fill('NA');
+  await page.getByRole('textbox', { name: 'previous experience *' }).click();
+  await page.getByRole('textbox', { name: 'previous experience *' }).fill('NA');
+  await page.getByRole('textbox', { name: 'GOALS: *' }).click();
+  await page.getByRole('textbox', { name: 'GOALS: *' }).fill('F');
+  await page.getByRole('textbox', { name: 'GOALS: *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'GOALS: *' }).fill('For testing purpose');
+  await page.getByRole('textbox', { name: 'What town do you live in? *' }).click();
+  await page.getByRole('textbox', { name: 'What town do you live in? *' }).fill('1');
+  await page.getByRole('checkbox', { name: 'What location(s) are you interested in? * Clinton (temporarily closed)' }).check();
+  await page.getByRole('textbox', { name: 'What days of the week are you' }).click();
+  await page.getByRole('textbox', { name: 'What days of the week are you' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'What days of the week are you' }).fill('NA');
+  await page.getByRole('textbox', { name: 'What is the earliest and' }).click();
+  await page.getByRole('textbox', { name: 'What is the earliest and' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Anything else *' }).click();
+  await page.getByRole('textbox', { name: 'Anything else *' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Anything else *' }).press('CapsLock');
+});

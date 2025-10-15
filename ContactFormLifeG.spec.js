@@ -1,0 +1,30 @@
+import { test, expect } from '@playwright/test';
+
+test('ContactFormLife', async ({ page }) => {
+  await page.goto('https://northjerseyaquatics.com/lifeguard-certification/');
+  await page.getByRole('textbox', { name: 'Parent/Guardian First Name *' }).click();
+  await page.getByRole('textbox', { name: 'Parent/Guardian First Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Parent/Guardian First Name *' }).fill('V');
+  await page.getByRole('textbox', { name: 'Parent/Guardian First Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Parent/Guardian First Name *' }).fill('Vrushali');
+  await page.getByRole('textbox', { name: 'Parent/Guardian First Name *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Parent/ Guardian Last Name * *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Parent/ Guardian Last Name * *' }).fill('S');
+  await page.getByRole('textbox', { name: 'Parent/ Guardian Last Name * *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Parent/ Guardian Last Name * *' }).fill('Soni');
+  await page.getByRole('textbox', { name: 'Parent/ Guardian Last Name * *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Email *' }).fill('vvaidya@tiuconsulting.com');
+  await page.getByRole('textbox', { name: 'Email *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Mobile *' }).fill('2021232520');
+  await page.getByRole('textbox', { name: 'Child Name and Age *' }).click();
+  await page.getByRole('textbox', { name: 'Child Name and Age *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Child Name and Age *' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Tell us about your potential' }).click();
+  await page.getByRole('textbox', { name: 'Tell us about your potential' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Full life guard course or' }).click();
+  await page.getByRole('textbox', { name: 'Full life guard course or' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Any Questions You Want to Ask' }).click();
+  await page.getByRole('textbox', { name: 'Any Questions You Want to Ask' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Any Questions You Want to Ask' }).press('CapsLock');
+  //await page.locator('#nf-field-294-wrap div').filter({ hasText: 'Submit' }).click();
+});

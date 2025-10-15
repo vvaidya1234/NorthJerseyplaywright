@@ -1,0 +1,35 @@
+import { test, expect } from '@playwright/test';
+
+test('LearnToSwim2', async ({ page }) => {
+  await page.goto('https://northjerseyaquatics.com/learn-to-swim/');
+  await page.getByRole('textbox', { name: 'First Name *' }).click();
+  await page.getByRole('textbox', { name: 'First Name *' }).fill('V');
+  await page.getByRole('textbox', { name: 'First Name *' }).fill('Vrushali');
+  await page.getByRole('textbox', { name: 'First Name *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Last Name *' }).fill('S');
+  await page.getByRole('textbox', { name: 'Last Name *' }).fill('Soni');
+  await page.getByRole('textbox', { name: 'Last Name *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Email *' }).fill('vvaidya@tiuconsulting.com');
+  await page.getByRole('textbox', { name: 'Email *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Phone *' }).fill('2021232524');
+  await page.getByRole('textbox', { name: 'Phone *' }).press('Tab');
+  await page.getByRole('spinbutton', { name: 'How many children are you' }).fill('1');
+  await page.getByRole('textbox', { name: '1st Child Name and Age' }).click();
+  await page.getByRole('textbox', { name: '1st Child Name and Age' }).fill('S');
+  await page.getByRole('textbox', { name: '1st Child Name and Age' }).fill('Sam');
+  await page.getByRole('textbox', { name: '1st Child Previous Experience' }).click();
+  await page.getByRole('textbox', { name: '1st Child Previous Experience' }).fill('na');
+  await page.getByRole('textbox', { name: '1st child skills and' }).click();
+  await page.getByRole('textbox', { name: '1st child skills and' }).fill('na');
+  await page.getByRole('checkbox', { name: 'What programs are you interested in? Adult Beginner/Intermediate (Ages 18)' }).check();
+  await page.getByRole('textbox', { name: 'What town do you live in? *' }).click();
+  await page.getByRole('textbox', { name: 'What town do you live in? *' }).fill('hudson');
+  await page.getByRole('checkbox', { name: 'What location(s) are you interested in? * Outdoor - Morris Twp - Stardust Pool' }).check();
+  await page.getByRole('textbox', { name: 'days of week *' }).click();
+  await page.getByRole('textbox', { name: 'days of week *' }).fill('2');
+  await page.getByRole('textbox', { name: 'earliest latest *' }).click();
+  await page.getByRole('textbox', { name: 'earliest latest *' }).fill('nan');
+  await page.getByRole('textbox', { name: 'Anything else *' }).click();
+  await page.getByRole('textbox', { name: 'Anything else *' }).fill('a');
+  await page.locator('.elementor-section.elementor-top-section.elementor-element.elementor-element-2b4875e').click();
+});

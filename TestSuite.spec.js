@@ -1,0 +1,9 @@
+import './ContactFormLifeG.spec.js';
+import './NewGetInTouch.spec.js';
+import './TooBusytoBrowse.spec.js';
+import './SubmitInstructororCoachShoutOut.spec.js';
+import './RequestInformationAboutThisProgram.spec.js';
+import './RequestaWithdrawalDetails.spec.js';
+import './RequestaTransfer.spec.js';
+import './LearntoSwim2.spec.js';
+import './GetInTouchForm2.spec.js';

@@ -1,0 +1,34 @@
+import { test, expect } from '@playwright/test';
+
+test('RequestWithdraw', async ({ page }) => {
+  await page.goto('https://northjerseyaquatics.com/request-a-withdrawal/');
+  await page.getByRole('textbox', { name: 'Parent/Guardian Name *' }).click();
+  await page.getByRole('textbox', { name: 'Parent/Guardian Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Parent/Guardian Name *' }).fill('V');
+  await page.getByRole('textbox', { name: 'Parent/Guardian Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Parent/Guardian Name *' }).fill('Vrushali');
+  await page.getByRole('textbox', { name: 'Parent/Guardian Name *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).fill('vvaidya@tiuconsulting,com');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).press('ArrowLeft');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).fill('vvaidya@tiuconsulting.com');
+  await page.getByRole('textbox', { name: 'Parent Email *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Parent´s Phone *' }).fill('1223212025');
+  await page.getByRole('textbox', { name: 'Parent´s Phone *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Swimmer’s name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Swimmer’s name *' }).fill('B');
+  await page.getByRole('textbox', { name: 'Swimmer’s name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Swimmer’s name *' }).fill('Baby');
+  await page.getByRole('textbox', { name: 'What class do you want to' }).click();
+  await page.getByRole('textbox', { name: 'What class do you want to' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'What class do you want to' }).fill('NA');
+  await page.getByLabel('What month will be your last').selectOption('march');
+  await page.getByRole('textbox', { name: 'Please describe why you will' }).click();
+  await page.getByRole('textbox', { name: 'Please describe why you will' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Is there something we can' }).click();
+  await page.getByRole('textbox', { name: 'Is there something we can' }).fill('NA');
+  await page.getByRole('textbox', { name: 'Tell us about your experience!' }).click();
+  await page.getByRole('textbox', { name: 'Tell us about your experience!' }).fill('NA');
+});

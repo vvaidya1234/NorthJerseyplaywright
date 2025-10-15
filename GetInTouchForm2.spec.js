@@ -1,0 +1,34 @@
+import { test, expect } from '@playwright/test';
+
+test('GetInTouch', async ({ page }) => {
+  await page.goto('https://northjerseyaquatics.com/');
+  await page.getByRole('textbox', { name: 'First Name *' }).click();
+  await page.getByRole('textbox', { name: 'First Name *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'First Name *' }).fill('VV');
+  await page.getByRole('textbox', { name: 'Last Name *' }).click();
+  await page.getByRole('textbox', { name: 'Last Name *' }).fill('VA');
+  await page.getByRole('textbox', { name: 'Email *' }).click();
+  await page.getByRole('textbox', { name: 'Email *' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email *' }).fill('vvaidya@tiuconsulting.com');
+  await page.getByRole('textbox', { name: 'Email *' }).press('Tab');
+  await page.getByRole('textbox', { name: 'Phone *' }).fill('1234590894');
+  await page.getByRole('spinbutton', { name: 'How many children are you' }).click();
+  await page.getByRole('spinbutton', { name: 'How many children are you' }).fill('1');
+  await page.waitForTimeout(5000);
+  await page.getByRole('textbox', { name: '1st Child Name and Age' }).click();
+  await page.waitForTimeout(5000);
+  await page.getByRole('textbox', { name: '1st Child Name and Age' }).fill('1');
+  await page.getByRole('textbox', { name: '1st Child Previous Experience' }).click();
+  await page.getByRole('textbox', { name: '1st Child Previous Experience' }).fill('na');
+  await page.getByRole('textbox', { name: '1st child skills and' }).click();
+  await page.getByRole('textbox', { name: '1st child skills and' }).fill('na');
+  await page.getByText('Adult Beginner/Intermediate (').click();
+  await page.getByText('Envy Sports Club, Parsippany').click();
+  await page.getByRole('textbox', { name: 'days of week *' }).click();
+  await page.getByRole('textbox', { name: 'days of week *' }).fill('na');
+  await page.getByRole('textbox', { name: 'earliest latest *' }).click();
+  await page.getByRole('textbox', { name: 'earliest latest *' }).fill('na');
+  await page.getByRole('textbox', { name: 'Anything else *' }).click();
+  await page.getByRole('textbox', { name: 'Anything else *' }).fill('na');
+  await page.locator('#nf-field-738-wrap div').filter({ hasText: 'Submit' }).click();
+});
